@@ -1,0 +1,25 @@
+# Main Python Application
+
+def welcome():
+    print("Welcome to DevOps Learning!")
+    print("My first GitHub project")
+    print("Learning Git Clone, Push and Pull")
+
+def addition(a, b):
+    return a + b
+
+def main():
+    welcome()
+
+    num1 = 10
+    num2 = 20
+
+    result = addition(num1, num2)
+
+    print("First Number:", num1)
+    print("Second Number:", num2)
+    print("Addition Result:", result)
+    print("Application executed successfully!")
+
+if __name__ == "__main__":
+    main()
